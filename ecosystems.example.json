@@ -1,0 +1,16 @@
+{
+  "ecosystems": [
+    {
+      "id": "alpha",
+      "label": "Alpha Org",
+      "handles": ["alpha_org", "alpha_devs"],
+      "program": { "name": "Alpha Builder Program", "url": "alpha.example" }
+    },
+    {
+      "id": "beta",
+      "label": "Beta Org",
+      "handles": ["beta_org", "beta_devs"],
+      "program": { "name": "Beta Builder Stage", "url": "beta.example" }
+    }
+  ]
+}

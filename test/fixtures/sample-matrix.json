@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-05-27T14:00:00Z",
+  "quarters": ["2025-Q3", "2025-Q4", "2026-Q1", "2026-Q2"],
+  "current_quarter": "2026-Q2",
+  "signal_version": 1,
+  "num_sources_used_total": 287,
+  "ecosystems": [
+    {
+      "id": "acme",
+      "label": "Acme",
+      "program": { "name": "Acme Builder Program", "url": "acme.example" },
+      "quarters": {
+        "2025-Q3": { "count": 8, "verified": [], "rejected": [], "errored": false },
+        "2025-Q4": { "count": 11, "verified": [], "rejected": [], "errored": false },
+        "2026-Q1": { "count": 7, "verified": [], "rejected": [], "errored": false },
+        "2026-Q2": { "count": 3, "verified": [], "rejected": [], "errored": false }
+      }
+    },
+    {
+      "id": "beta",
+      "label": "Beta",
+      "program": { "name": "Beta Builder Stage", "url": "beta.example" },
+      "quarters": {
+        "2025-Q3": { "count": 3, "verified": [], "rejected": [], "errored": false },
+        "2025-Q4": { "count": 5, "verified": [], "rejected": [], "errored": false },
+        "2026-Q1": { "count": 2, "verified": [], "rejected": [], "errored": false },
+        "2026-Q2": { "count": 1, "verified": [], "rejected": [], "errored": false }
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Below is an X post URL and an excerpt a prior discovery pass captured. Judge independently whether the post matches the rules.
+
+URL: https://x.com/acme_org/status/123
+Excerpt: Excited about Acme Builder Program cohort 4.
+Required: post text contains the exact phrase "Acme Builder Program" (case-insensitive, whitespace-collapsed) OR contains a URL whose host is "acme.example" or a subdomain of it.
+
+Reply with strict JSON matching the schema. If the excerpt is too short or ambiguous to determine, set verified=false with reason explaining the ambiguity.

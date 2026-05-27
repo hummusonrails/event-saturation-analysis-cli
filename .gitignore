@@ -1,0 +1,7 @@
+node_modules/
+.cache/
+reports/
+ecosystems.json
+docs/
+*.log
+.DS_Store

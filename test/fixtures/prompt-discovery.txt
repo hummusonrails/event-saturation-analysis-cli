@@ -1,0 +1,10 @@
+List every X post from accounts @acme_org OR @acme_devs published between 2025-10-01 and 2025-10-31 (inclusive) that meets BOTH of:
+1. The post is an original post, not a reply, retweet, or quote tweet.
+2. The post text contains the exact phrase "Acme Builder Program" (case-insensitive, whitespace-collapsed) OR contains a URL whose host is "acme.example" or a subdomain of it.
+
+Use the x_search tool. Search exhaustively within the date range. For each matching post capture:
+- url: the post URL
+- excerpt: the sentence containing the match
+- match_reason: "name" if matched by phrase, "url" if matched by URL
+
+Reply with strict JSON matching the provided schema. Return {"candidates": []} if there are no matches.
